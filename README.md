@@ -38,6 +38,10 @@ Spring creates each component and supplies its dependencies through constructors
 .
 ├── .github/workflows/ci.yml
 ├── .mvn/wrapper/maven-wrapper.properties
+├── screenshots/
+│   ├── docker-compose-running.png
+│   ├── get-books-response.png
+│   └── github-actions-success.png
 ├── src/main/java/com/alsati/bookmanagementapi/
 │   ├── BookManagementApiApplication.java
 │   ├── controller/BookController.java
@@ -53,6 +57,20 @@ Spring creates each component and supplies its dependencies through constructors
 ├── mvnw.cmd
 └── pom.xml
 ```
+
+## Screenshots
+
+Docker Compose running the application:
+
+![Docker Compose showing the running Book Management API container](screenshots/docker-compose-running.png)
+
+Successful GitHub Actions CI workflow:
+
+![Successful GitHub Actions CI run](screenshots/github-actions-success.png)
+
+The API response from `GET /api/books`:
+
+![JSON response from the books endpoint](screenshots/get-books-response.png)
 
 ## API
 
